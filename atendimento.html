@@ -22,36 +22,32 @@
             <label for="telefone">Telefone:</label> <br>
             <input type="text" id="telefone" name="telefone" size="50">
 <br><br>
-            <label for="tipo_de_atendimento">Tipo de atendimento:</label> <br>
-            <input type="select" id="tipo_de_atendimento" name="tipo_de_atendimento" size="50">
-            <option value="duvida">Presencial</option>
-            <option value="online">Online</option>
-            <option value="telefone">Telefone</option>
+            <label for="tipo_de_atendimento">Tipo de atendimento:</label> <br><br>
+            <select id="tipo_de_atendimento" name="tipo_de_atendimento">
+                <option value="duvida">Dúvida</option>
+                <option value="reclamacao">Reclamação</option>
+                <option value="sugestao">Sugestão</option>
+            </select>
 <br><br>
-            <label for="senha">Senha:</label> <br>
-            <input type="password" id="senha" name="senha" size="50">
+            <label for="radio">Prioridade:</label> <br>
+            <input type="radio" id="alta" name="prioridade" size="50">
+            <label for="alta">Alta</label>
+            <input type="radio" id="media" name="prioridade" size="50">
+            <label for="media">Média</label>
+            <input type="radio" id="baixa" name="prioridade" size="50">
+            <label for="baixa">Baixa</label>
 <br><br>
-            <label for="confirmar_senha">Confirmar senha:</label> <br>
-            <input type="password" id="confirmar_senha" name="confirmar_senha" size="50">
-
+            <label for="descricao">Descrição detalhada:</label> <br>
+            <textarea id="descricao" name="descricao" rows="4" cols="50"></textarea>
 <br><br>
-            <label for="email">Email do aluno:</label> <br>
-            <input type="text" id="email" name="email" size="50">
+            <label for="anexo">Anexar arquivo:</label> <br>
+            <input type="file" id="anexo" name="anexo">
 <br><br>
-            <label for="data_nascimento">Data de nascimento:</label> <br>
-            <input type="text" id="registro_aluno" name="registro_aluno" size="50">
-<br><br>
-            <label for="genero">Gênero:</label> <br>
-            <input type="radio" id="masculino" name="genero" size="50">
-            <label for="masculino">Masculino</label>
-            <input type="radio" id="feminino" name="genero" size="50">
-            <label for="feminino">Feminino</label>
-<br><br>            
-            <label for="termos">Aceito os termos e condições:</label>
-            <input type="checkbox" id="termos" name="termos" size="50">
+            <label for="autorizar_contato">Autorizar contato:</label> <br>
+            <input type="checkbox" id="autorizar_contato" name="autorizar_contato">
 <br><br>
             <input type="submit" value="Enviar">
-            <input type="reset" value="Limpar">
+<br><br>            
         </form>
 
 
